@@ -1,0 +1,28 @@
+# Unreal Engine 5 Ignored Folders
+**/Binaries/
+**/Build/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/.vs/
+**/.vscode/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Python Ignored Files
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.ipynb_checkpoints/
+
+# OS Files
+.DS_Store
+Thumbs.db
